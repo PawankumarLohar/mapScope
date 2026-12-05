@@ -1,0 +1,225 @@
+     VMA      LMA     Size Align Out     In      Symbol
+       0        0        0     1 _Min_Heap_Size = 0x2000
+       0        0        0     1 _Min_Stack_Size = 0x1000
+       0        0        0     1 _estack = ORIGIN(RAM) + LENGTH(RAM)
+ 8000000  8000000       dc     4 .isr_vector
+ 8000000  8000000        0     1         . = ALIGN(4)
+ 8000000  8000000       dc     4         ../stm32/obj/startup.o:(.isr_vector)
+ 8000000  8000000       dc     1                 g_pfnVectors
+ 80000dc  80000dc        0     1         . = ALIGN(4)
+ 80000dc  80000dc      358     4 .text
+ 80000dc  80000dc        0     1         . = ALIGN(4)
+ 80000dc  80000dc        2     4         ../stm32/obj/startup.o:(.text.Default_Handler)
+ 80000dc  80000dc        0     1                 $t
+ 80000dd  80000dd        2     1                 Default_Handler
+ 80000dd  80000dd        2     1                 NMI_Handler
+ 80000dd  80000dd        2     1                 HardFault_Handler
+ 80000dd  80000dd        2     1                 MemManage_Handler
+ 80000dd  80000dd        2     1                 BusFault_Handler
+ 80000dd  80000dd        2     1                 UsageFault_Handler
+ 80000dd  80000dd        2     1                 SVC_Handler
+ 80000dd  80000dd        2     1                 PendSV_Handler
+ 80000dd  80000dd        2     1                 EXTI0_IRQHandler
+ 80000dd  80000dd        2     1                 TIM2_IRQHandler
+ 80000e0  80000e0       5e     4         ../stm32/obj/startup.o:(.text.Reset_Handler)
+ 80000e0  80000e0        0     1                 $t
+ 80000e1  80000e1       5e     1                 Reset_Handler
+ 800013e  800013e        2     2         ../stm32/obj/startup.o:(.text.__aeabi_unwind_cpp_pr0)
+ 800013e  800013e        0     1                 $t
+ 800013f  800013f        2     1                 __aeabi_unwind_cpp_pr0
+ 800013f  800013f        2     1                 __aeabi_unwind_cpp_pr1
+ 8000140  8000140       ca     4         ../stm32/obj/main.o:(.text.main)
+ 8000140  8000140        0     1                 $t
+ 8000141  8000141       ca     1                 main
+ 800020c  800020c       12     4         ../stm32/obj/main.o:(.text.SystemInit)
+ 800020c  800020c        0     1                 $t
+ 800020d  800020d       12     1                 SystemInit
+ 8000220  8000220       32     4         ../stm32/obj/crc_tables.o:(.text.crc32_compute)
+ 8000220  8000220        0     1                 $t
+ 8000221  8000221       32     1                 crc32_compute
+ 8000254  8000254       32     4         ../stm32/obj/crc_tables.o:(.text.crc16_ccitt)
+ 8000254  8000254        0     1                 $t
+ 8000255  8000255       32     1                 crc16_ccitt
+ 8000288  8000288       22     4         ../stm32/obj/libdrivers.a(gpio.o):(.text.gpio_init)
+ 8000288  8000288        0     1                 $t
+ 8000289  8000289       22     1                 gpio_init
+ 80002ac  80002ac       1e     4         ../stm32/obj/libdrivers.a(gpio.o):(.text.gpio_toggle)
+ 80002ac  80002ac        0     1                 $t
+ 80002ad  80002ad       1e     1                 gpio_toggle
+ 80002cc  80002cc       2e     4         ../stm32/obj/libdrivers.a(uart.o):(.text.uart_init)
+ 80002cc  80002cc        0     1                 $t
+ 80002cd  80002cd       2e     1                 uart_init
+ 80002fc  80002fc       22     4         ../stm32/obj/libdrivers.a(uart.o):(.text.uart_puts)
+ 80002fc  80002fc        0     1                 $t
+ 80002fd  80002fd       22     1                 uart_puts
+ 8000320  8000320       34     4         ../stm32/obj/libdrivers.a(uart.o):(.text.uart_getc)
+ 8000320  8000320        0     1                 $t
+ 8000321  8000321       34     1                 uart_getc
+ 8000354  8000354       28     4         ../stm32/obj/libdrivers.a(uart.o):(.text.USART2_IRQHandler)
+ 8000354  8000354        0     1                 $t
+ 8000355  8000355       28     1                 USART2_IRQHandler
+ 800037c  800037c       82     4         ../stm32/obj/libdrivers.a(clock.o):(.text.clock_init)
+ 800037c  800037c        0     1                 $t
+ 800037d  800037d       82     1                 clock_init
+ 8000400  8000400        c     4         ../stm32/obj/libdrivers.a(clock.o):(.text.clock_get_hz)
+ 8000400  8000400        0     1                 $t
+ 8000401  8000401        c     1                 clock_get_hz
+ 800040c  800040c       10     4         ../stm32/obj/libdrivers.a(clock.o):(.text.SysTick_Handler)
+ 800040c  800040c        0     1                 $t
+ 800040d  800040d       10     1                 SysTick_Handler
+ 800041c  800041c       16     4         ../stm32/obj/libdrivers.a(clock.o):(.text.delay_ms)
+ 800041c  800041c        0     1                 $t
+ 800041d  800041d       16     1                 delay_ms
+ 8000432  8000432        2     1         . = ALIGN(4)
+ 8000434  8000434        0     1         _etext = .
+ 8000434  8000434      628     4 .rodata
+ 8000434  8000434        0     1         . = ALIGN(4)
+ 8000434  8000434      400     4         ../stm32/obj/crc_tables.o:(.rodata.crc32_table)
+ 8000434  8000434      400     1                 crc32_table
+ 8000834  8000834      200     2         ../stm32/obj/crc_tables.o:(.rodata.crc16_ccitt_table)
+ 8000834  8000834      200     1                 crc16_ccitt_table
+ 8000a34  8000a34       16     1         <internal>:(.rodata.str1.1)
+ 8000a4a  8000a4a       10     1         <internal>:(.rodata.cst16)
+ 8000a5a  8000a5a        2     1         . = ALIGN(4)
+ 8000a5c  8000a5c       28     4 .ARM.exidx
+ 8000a5c  8000a5c        0     1         __exidx_start = .
+ 8000a5c  8000a5c       28     4         <internal>:(.ARM.exidx)
+ 8000a84  8000a84        0     1         __exidx_end = .
+ 8000a84  8000a84        0     1 _sidata = LOADADDR(.data)
+20000000  8000a84       4c     4 .data
+20000000  8000a84        0     1         . = ALIGN(4)
+20000000  8000a84        0     1         _sdata = .
+20000000  8000a84       40     4         ../stm32/obj/buffers.o:(.data.g_calibration)
+20000000  8000a84       40     1                 g_calibration
+20000040  8000ac4        4     4         ../stm32/obj/buffers.o:(.data.g_banner)
+20000040  8000ac4        4     1                 g_banner
+20000044  8000ac8        4     4         ../stm32/obj/libdrivers.a(gpio.o):(.data.s_gpio_shadow)
+20000044  8000ac8        4     1                 s_gpio_shadow
+20000048  8000acc        4     4         ../stm32/obj/libdrivers.a(clock.o):(.data.s_sysclk_hz)
+20000048  8000acc        4     1                 s_sysclk_hz
+2000004c  8000ad0        0     1         . = ALIGN(4)
+2000004c  8000ad0        0     1         _edata = .
+20000060 20000060     290c    32 .bss
+20000060 20000060        0     1         . = ALIGN(4)
+20000060 20000060        0     1         _sbss = .
+20000060 20000060        0     1         __bss_start__ = _sbss
+20000060 20000060      800     1         ../stm32/obj/buffers.o:(.bss.g_rx_buffer)
+20000060 20000060      800     1                 g_rx_buffer
+20000860 20000860     2000    32         ../stm32/obj/buffers.o:(.bss.g_dma_buffer)
+20000860 20000860     2000     1                 g_dma_buffer
+20002860 20002860        4     4         ../stm32/obj/libdrivers.a(uart.o):(.bss.s_head)
+20002860 20002860        4     1                 s_head
+20002864 20002864        4     4         ../stm32/obj/libdrivers.a(uart.o):(.bss.s_tail)
+20002864 20002864        4     1                 s_tail
+20002868 20002868      100     1         ../stm32/obj/libdrivers.a(uart.o):(.bss.s_uart_rx_ring)
+20002868 20002868      100     1                 s_uart_rx_ring
+20002968 20002968        4     4         ../stm32/obj/libdrivers.a(clock.o):(.bss.g_ticks)
+20002968 20002968        4     1                 g_ticks
+2000296c 2000296c        0     1         . = ALIGN(4)
+2000296c 2000296c        0     1         _ebss = .
+2000296c 2000296c        0     1         __bss_end__ = _ebss
+2000296c 2000296c       24     4 ram_noinit
+2000296c 2000296c        0     1         . = ALIGN(4)
+2000296c 2000296c       24     4         ../stm32/obj/main.o:(.ram_noinit)
+2000296c 2000296c        4     1                 g_boot_count
+20002970 20002970       20     1                 g_reset_reason
+20002990 20002990        0     1         . = ALIGN(4)
+20002990 20002990      100     1 __ram_noinit$$
+20002990 20002990        0     1         . = ALIGN(4)
+20002990 20002990      100     1         ../stm32/obj/main.o:(.renesas_noinit)
+20002990 20002990      100     1                 g_persist_log
+20002a90 20002a90        0     1         . = ALIGN(4)
+20002a90 20002a90     3000     1 ._user_heap_stack
+20002a90 20002a90        0     1         . = ALIGN(8)
+20002a90 20002a90     2000     1         . = . + _Min_Heap_Size
+20004a90 20004a90     1000     1         . = . + _Min_Stack_Size
+20005a90 20005a90        0     1         . = ALIGN(8)
+10000000 10000000     1000     4 .ccmram
+10000000 10000000        0     1         . = ALIGN(4)
+10000000 10000000        0     1         _sccmram = .
+10000000 10000000     1000     4         ../stm32/obj/main.o:(.ccmram)
+10000000 10000000     1000     1                 g_fast_stack_area
+10001000 10001000        0     1         . = ALIGN(4)
+10001000 10001000        0     1         _eccmram = .
+       0        0       41     1 .ARM.attributes
+       0        0       41     1         ../stm32/obj/startup.o:(.ARM.attributes)
+       0        0      550     4 .symtab
+       0        0      550     4         <internal>:(.symtab)
+       0        0       8f     1 .shstrtab
+       0        0       8f     1         <internal>:(.shstrtab)
+       0        0      375     1 .strtab
+       0        0      375     1         <internal>:(.strtab)
+
+Cross Reference Table
+
+Symbol                                            File
+Default_Handler                                   ../stm32/obj/startup.o
+Reset_Handler                                     ../stm32/obj/startup.o
+_edata                                            stm32f4-lld.ld:62
+                                                  ../stm32/obj/startup.o
+_sdata                                            stm32f4-lld.ld:58
+                                                  ../stm32/obj/startup.o
+_sidata                                           stm32f4-lld.ld:53
+                                                  ../stm32/obj/startup.o
+_ebss                                             stm32f4-lld.ld:74
+                                                  ../stm32/obj/startup.o
+_sbss                                             stm32f4-lld.ld:68
+                                                  ../stm32/obj/startup.o
+SystemInit                                        ../stm32/obj/main.o
+                                                  ../stm32/obj/startup.o
+main                                              ../stm32/obj/main.o
+                                                  ../stm32/obj/startup.o
+__aeabi_unwind_cpp_pr0                            ../stm32/obj/startup.o
+                                                  ../stm32/obj/main.o
+g_pfnVectors                                      ../stm32/obj/startup.o
+_estack                                           stm32f4-lld.ld:13
+                                                  ../stm32/obj/startup.o
+NMI_Handler                                       ../stm32/obj/startup.o
+HardFault_Handler                                 ../stm32/obj/startup.o
+MemManage_Handler                                 ../stm32/obj/startup.o
+BusFault_Handler                                  ../stm32/obj/startup.o
+UsageFault_Handler                                ../stm32/obj/startup.o
+SVC_Handler                                       ../stm32/obj/startup.o
+PendSV_Handler                                    ../stm32/obj/startup.o
+SysTick_Handler                                   ../stm32/obj/libdrivers.a(clock.o)
+                                                  ../stm32/obj/startup.o
+EXTI0_IRQHandler                                  ../stm32/obj/startup.o
+TIM2_IRQHandler                                   ../stm32/obj/startup.o
+USART2_IRQHandler                                 ../stm32/obj/libdrivers.a(uart.o)
+                                                  ../stm32/obj/startup.o
+__aeabi_unwind_cpp_pr1                            ../stm32/obj/startup.o
+clock_init                                        ../stm32/obj/libdrivers.a(clock.o)
+                                                  ../stm32/obj/main.o
+gpio_init                                         ../stm32/obj/libdrivers.a(gpio.o)
+                                                  ../stm32/obj/main.o
+uart_init                                         ../stm32/obj/libdrivers.a(uart.o)
+                                                  ../stm32/obj/main.o
+g_boot_count                                      ../stm32/obj/main.o
+g_banner                                          ../stm32/obj/buffers.o
+                                                  ../stm32/obj/main.o
+uart_puts                                         ../stm32/obj/libdrivers.a(uart.o)
+                                                  ../stm32/obj/main.o
+g_rx_buffer                                       ../stm32/obj/buffers.o
+                                                  ../stm32/obj/main.o
+g_dma_buffer                                      ../stm32/obj/buffers.o
+                                                  ../stm32/obj/main.o
+g_calibration                                     ../stm32/obj/buffers.o
+                                                  ../stm32/obj/main.o
+g_persist_log                                     ../stm32/obj/main.o
+g_fast_stack_area                                 ../stm32/obj/main.o
+g_reset_reason                                    ../stm32/obj/main.o
+crc16_ccitt                                       ../stm32/obj/crc_tables.o
+                                                  ../stm32/obj/main.o
+gpio_toggle                                       ../stm32/obj/libdrivers.a(gpio.o)
+                                                  ../stm32/obj/main.o
+delay_ms                                          ../stm32/obj/libdrivers.a(clock.o)
+                                                  ../stm32/obj/main.o
+uart_getc                                         ../stm32/obj/libdrivers.a(uart.o)
+                                                  ../stm32/obj/main.o
+crc32_compute                                     ../stm32/obj/crc_tables.o
+                                                  ../stm32/obj/main.o
+crc32_table                                       ../stm32/obj/crc_tables.o
+crc16_ccitt_table                                 ../stm32/obj/crc_tables.o
+clock_get_hz                                      ../stm32/obj/libdrivers.a(clock.o)
+                                                  ../stm32/obj/libdrivers.a(uart.o)
+g_ticks                                           ../stm32/obj/libdrivers.a(clock.o)

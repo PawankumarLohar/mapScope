@@ -1,0 +1,144 @@
+.treemapCard {
+  padding: 16px;
+  margin-bottom: 28px;
+}
+
+.treemap {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.group {
+  position: absolute;
+  border-radius: 10px;
+  background: hsl(var(--h) 45% 93%);
+}
+
+[data-theme='dark'] .group {
+  background: hsl(var(--h) 20% 16%);
+}
+
+.groupLabel {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  top: 3px;
+  font-size: var(--text-caption);
+  font-weight: 600;
+  color: hsl(var(--h) 45% 28%);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+[data-theme='dark'] .groupLabel {
+  color: hsl(var(--h) 60% 78%);
+}
+
+.groupLabel span {
+  font-weight: 400;
+  opacity: 0.75;
+}
+
+.leaf {
+  position: absolute;
+  border: 0;
+  padding: 0;
+  border-radius: 6px;
+  background: hsl(var(--h) 60% 82%);
+  color: hsl(var(--h) 50% 22%);
+  cursor: pointer;
+  overflow: hidden;
+  font: inherit;
+  text-align: left;
+  transition: filter var(--dur-fast) var(--ease);
+}
+
+.leaf:hover {
+  filter: brightness(0.94) saturate(1.2);
+}
+
+[data-theme='dark'] .leaf {
+  background: hsl(var(--h) 35% 32%);
+  color: hsl(var(--h) 60% 90%);
+}
+
+[data-theme='dark'] .leaf:hover {
+  filter: brightness(1.15);
+}
+
+.leafText {
+  position: absolute;
+  inset: 5px 7px;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  overflow: hidden;
+}
+
+.leafName {
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.leafSize {
+  font-size: 11px;
+  opacity: 0.8;
+  font-variant-numeric: tabular-nums;
+}
+
+.caption {
+  margin-top: 12px;
+  font-size: var(--text-footnote);
+  color: var(--label-secondary);
+}
+
+.toolbar {
+  margin-bottom: 16px;
+}
+
+.tableCard {
+  padding: 6px 6px 0;
+  margin-bottom: 48px;
+}
+
+.tableWrap {
+  overflow-x: auto;
+}
+
+.nameCell {
+  max-width: 340px;
+  white-space: nowrap;
+}
+
+.swatch {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  margin-right: 9px;
+  vertical-align: -1px;
+  background: hsl(var(--h) 60% 72%);
+}
+
+[data-theme='dark'] .swatch {
+  background: hsl(var(--h) 45% 45%);
+}
+
+.name {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.footer {
+  padding: 12px 14px 14px;
+  font-size: var(--text-footnote);
+  color: var(--label-secondary);
+  border-top: 1px solid var(--separator);
+}

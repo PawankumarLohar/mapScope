@@ -1,0 +1,57 @@
+.root {
+  position: relative;
+}
+
+.trigger {
+  height: 30px;
+  font-size: var(--text-footnote);
+}
+
+.menu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  z-index: 120;
+  min-width: 210px;
+  padding: 6px;
+  border-radius: 14px;
+  background: var(--nav-bg);
+  backdrop-filter: saturate(180%) blur(24px);
+  -webkit-backdrop-filter: saturate(180%) blur(24px);
+  box-shadow: var(--shadow-pop);
+  animation: fade-in var(--dur-fast) var(--ease) both;
+}
+
+.item {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  font: inherit;
+  font-size: var(--text-subhead);
+  color: var(--label);
+  text-align: left;
+  cursor: pointer;
+}
+
+.item:hover,
+.item:focus-visible {
+  background: var(--accent);
+  color: #fff;
+  outline: none;
+}
+
+.hint {
+  font-size: var(--text-caption);
+  color: var(--label-tertiary);
+}
+
+.item:hover .hint,
+.item:focus-visible .hint {
+  color: rgb(255 255 255 / 0.8);
+}

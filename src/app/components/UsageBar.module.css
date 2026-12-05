@@ -1,0 +1,18 @@
+.bar {
+  display: flex;
+  width: 100%;
+  overflow: hidden;
+  background: var(--fill-strong);
+  gap: 1.5px;
+}
+
+.seg {
+  display: block;
+  height: 100%;
+  min-width: 2px;
+  flex: none;
+  transition: width var(--dur-slow) var(--ease-out);
+}
+.seg:hover {
+  filter: brightness(1.08) saturate(1.1);
+}

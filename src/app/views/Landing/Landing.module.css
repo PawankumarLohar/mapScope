@@ -1,0 +1,406 @@
+.landing {
+  padding-bottom: 0;
+}
+
+.hero {
+  text-align: center;
+  padding-top: 92px;
+  padding-bottom: 44px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.eyebrow {
+  margin-bottom: 14px;
+}
+
+.heroTitle {
+  margin: 0;
+}
+
+.heroSub {
+  margin: 24px 0 0;
+  max-width: 640px;
+  font-family: var(--font-display);
+  font-size: clamp(19px, 2vw, 24px);
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+  font-weight: 400;
+}
+
+.heroActions {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  margin-top: 32px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.heroHint {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 22px 0 0;
+}
+
+.stage {
+  position: relative;
+  overflow: hidden;
+  margin: 28px 0 40px;
+  border-radius: var(--radius-xl);
+  background: var(--bg-elevated);
+  box-shadow: var(--shadow-md);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 32px;
+  padding: 48px 88px 48px 56px;
+  outline: 2px dashed transparent;
+  outline-offset: -14px;
+}
+
+/* no motion in this card: only the drop outline appears while a file is dragged over it */
+.stageOver {
+  outline-color: var(--accent);
+}
+
+.stageText {
+  min-width: 0;
+}
+
+.stageTitle {
+  margin: 0 0 26px;
+  font-family: var(--font-display);
+  font-size: var(--text-title2);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+.heroDiagram {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.figureCaption {
+  margin: 0;
+  font-size: var(--text-footnote);
+  color: var(--label-secondary);
+  text-align: center;
+}
+
+.captionLink {
+  border: 0;
+  background: none;
+  padding: 0;
+  font: inherit;
+  color: var(--link);
+  cursor: pointer;
+}
+
+.captionLink:hover {
+  text-decoration: underline;
+}
+
+.stageFlecks {
+  width: 64px !important;
+}
+
+.findSection {
+  padding-bottom: var(--section-gap);
+}
+
+.findSection h3 {
+  margin: 0 0 6px;
+}
+
+.findSection > p {
+  margin: 0 0 18px;
+}
+
+.section {
+  padding: var(--section-gap) 0;
+}
+
+.sectionHead {
+  max-width: 720px;
+  margin-bottom: 36px;
+}
+
+.sectionHead h2 {
+  margin: 0 0 12px;
+}
+
+.sectionHead p {
+  margin: 0;
+}
+
+.samples {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+.sample {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 22px 22px 18px;
+  text-align: left;
+  border: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  min-height: 210px;
+}
+
+.sample:disabled {
+  cursor: progress;
+  opacity: 0.7;
+}
+
+.sampleArch {
+  font-size: var(--text-caption);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--orange);
+  text-transform: uppercase;
+}
+
+.sampleTitle {
+  font-family: var(--font-display);
+  font-size: var(--text-title3);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+.sampleSub {
+  font-size: var(--text-callout);
+  color: var(--label);
+}
+
+.sampleBlurb {
+  font-size: var(--text-subhead);
+  color: var(--label-secondary);
+  line-height: 1.45;
+}
+
+.sampleMeta {
+  margin-top: auto;
+  padding-top: 14px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: var(--text-caption);
+  color: var(--label-tertiary);
+}
+
+.allToggle {
+  display: flex;
+  justify-content: center;
+  margin-top: 32px;
+}
+
+.allList {
+  margin-top: 32px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(520px, 1fr));
+  gap: 28px 36px;
+}
+
+.group ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.group li {
+  border-bottom: 1px solid var(--separator);
+  padding: 8px 0;
+}
+
+.groupTitle {
+  margin: 0 0 6px;
+  font-size: var(--text-footnote);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--label-secondary);
+}
+
+.listItem {
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(120px, 1.1fr) 1.4fr auto;
+  grid-template-areas:
+    'device title size'
+    'tool tool tool';
+  gap: 2px 12px;
+  border: 0;
+  background: none;
+  padding: 2px 0;
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+.listItem:hover .listDevice {
+  color: var(--link);
+}
+
+.listDevice {
+  grid-area: device;
+  font-weight: 600;
+  font-size: var(--text-callout);
+}
+
+.listTitle {
+  grid-area: title;
+  font-size: var(--text-callout);
+  color: var(--label-secondary);
+}
+
+.listTool {
+  grid-area: tool;
+  font-size: var(--text-caption);
+  color: var(--label-tertiary);
+}
+
+.listSize {
+  grid-area: size;
+  font-size: var(--text-footnote);
+  color: var(--label-tertiary);
+  font-variant-numeric: tabular-nums;
+}
+
+.listSource {
+  display: inline-block;
+  margin-top: 2px;
+  font-size: var(--text-caption);
+  color: var(--link);
+}
+
+.toolchains {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 0 32px;
+}
+
+.toolchains li {
+  display: grid;
+  gap: 3px;
+  padding: 18px 0;
+  border-top: 1px solid var(--separator);
+}
+
+.toolName {
+  font-size: var(--text-body);
+  font-weight: 600;
+}
+
+.toolDetail {
+  font-size: var(--text-subhead);
+  color: var(--label-secondary);
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 18px;
+}
+
+.feature {
+  padding: 28px 26px;
+  display: grid;
+  gap: 10px;
+  align-content: start;
+}
+
+.feature h3 {
+  margin: 6px 0 0;
+}
+
+.feature p {
+  margin: 0;
+}
+
+.featureIcon {
+  color: var(--accent);
+}
+
+@media (max-width: 1068px) {
+  .stage {
+    grid-template-columns: 1fr;
+    padding: 40px 72px 40px 40px;
+  }
+}
+
+@media (max-width: 834px) {
+  .stage {
+    grid-template-columns: 1fr;
+    padding: 32px 56px 32px 24px;
+  }
+
+  .heroDiagram {
+    overflow-x: auto;
+  }
+
+  .allList {
+    grid-template-columns: 1fr;
+  }
+}
+
+.findList {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  column-gap: 28px;
+}
+
+.findRow {
+  display: grid;
+  gap: 2px;
+  padding: 12px 0;
+  border-top: 1px solid var(--separator);
+}
+
+.findRow dt {
+  font-weight: 600;
+  font-size: var(--text-callout);
+}
+
+.findRow dd {
+  margin: 0;
+  display: grid;
+  gap: 4px;
+}
+
+.findHow {
+  font-size: var(--text-subhead);
+  color: var(--label-secondary);
+}
+
+.findCode {
+  justify-self: start;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: var(--fill);
+  color: var(--label);
+}
+
+@media (max-width: 600px) {
+  .heroDiagram {
+    display: none;
+  }
+}

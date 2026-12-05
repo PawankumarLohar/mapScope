@@ -1,0 +1,155 @@
+.regions {
+  padding: 22px 24px 12px;
+  margin-bottom: 28px;
+}
+
+.regions h2 {
+  margin: 0 0 4px;
+}
+
+.regions p {
+  margin: 0 0 12px;
+  max-width: 720px;
+}
+
+.regionName {
+  font-weight: 600;
+  margin-right: 8px;
+}
+
+.select {
+  height: 30px;
+  width: auto;
+  padding: 0 28px 0 10px;
+  font-size: var(--text-subhead);
+}
+
+.capInput {
+  height: 30px;
+  width: 130px;
+  padding: 0 10px;
+  font-size: var(--text-footnote);
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.kindChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  flex: 1;
+}
+
+.kindChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 30px;
+  padding: 0 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--separator-strong);
+  background: transparent;
+  color: var(--label);
+  font: inherit;
+  font-size: var(--text-footnote);
+  cursor: pointer;
+  transition: background var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease);
+}
+
+.kindChip:hover {
+  background: var(--fill);
+}
+
+.kindChipOn {
+  background: var(--label);
+  border-color: var(--label);
+  color: var(--bg);
+}
+
+.kindChipOn:hover {
+  background: var(--label);
+}
+
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--text-subhead);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.toggle input {
+  accent-color: var(--accent);
+  width: 16px;
+  height: 16px;
+}
+
+.tableCard {
+  padding: 6px 6px 0;
+  margin-bottom: 48px;
+}
+
+.tableWrap {
+  overflow-x: auto;
+}
+
+.row {
+  cursor: pointer;
+}
+
+.nameCell {
+  max-width: 320px;
+}
+
+.name {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.kindCell {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.inlineSelect {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  font: inherit;
+  font-size: var(--text-subhead);
+  color: var(--label);
+  padding: 2px 4px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.inlineSelect:hover,
+.inlineSelect:focus-visible {
+  background: var(--fill);
+  outline: none;
+}
+
+.overridden {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.footer {
+  padding: 12px 14px 14px;
+  font-size: var(--text-footnote);
+  color: var(--label-secondary);
+  border-top: 1px solid var(--separator);
+}

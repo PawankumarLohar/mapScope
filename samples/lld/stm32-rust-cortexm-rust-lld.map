@@ -1,0 +1,83 @@
+     VMA      LMA     Size Align Out     In      Symbol
+       0        0        0     1 _stack_start = ORIGIN(RAM) + LENGTH(RAM)
+ 8000000  8000000       40     4 .vector_table
+ 8000000  8000000        4     1         LONG(_stack_start)
+ 8000004  8000004        4     4         /Users/mike/linker-map-viewer-work/build/rust-cortexm/target/thumbv7em-none-eabihf/release/deps/rust_cortexm-624aaea38f1e54b4.rust_cortexm.61e5cf3f4fcc3829-cgu.0.rcgu.o:(.vector_table.reset_vector)
+ 8000004  8000004        4     1                 __RESET_VECTOR
+ 8000008  8000008       38     4         /Users/mike/linker-map-viewer-work/build/rust-cortexm/target/thumbv7em-none-eabihf/release/deps/rust_cortexm-624aaea38f1e54b4.rust_cortexm.61e5cf3f4fcc3829-cgu.0.rcgu.o:(.vector_table.exceptions)
+ 8000008  8000008       38     1                 __EXCEPTIONS
+ 8000040  8000040      140     2 .text
+ 8000040  8000040        6     2         /Users/mike/linker-map-viewer-work/build/rust-cortexm/target/thumbv7em-none-eabihf/release/deps/rust_cortexm-624aaea38f1e54b4.rust_cortexm.61e5cf3f4fcc3829-cgu.0.rcgu.o:(.text.DefaultHandler)
+ 8000040  8000040        0     1                 $t
+ 8000041  8000041        6     1                 DefaultHandler
+ 8000046  8000046       56     2         /Users/mike/linker-map-viewer-work/build/rust-cortexm/target/thumbv7em-none-eabihf/release/deps/rust_cortexm-624aaea38f1e54b4.rust_cortexm.61e5cf3f4fcc3829-cgu.0.rcgu.o:(.text.Reset)
+ 8000046  8000046        0     1                 $t
+ 8000047  8000047       56     1                 Reset
+ 800009c  800009c       2c     2         /Users/mike/linker-map-viewer-work/build/rust-cortexm/target/thumbv7em-none-eabihf/release/deps/rust_cortexm-624aaea38f1e54b4.rust_cortexm.61e5cf3f4fcc3829-cgu.0.rcgu.o:(.text._RNvCs8p6DN5bTrrp_12rust_cortexm4crc8)
+ 800009c  800009c        0     1                 $t
+ 800009d  800009d       2c     1                 rust_cortexm::crc8
+ 80000c8  80000c8       62     2         /Users/mike/linker-map-viewer-work/build/rust-cortexm/target/thumbv7em-none-eabihf/release/deps/rust_cortexm-624aaea38f1e54b4.rust_cortexm.61e5cf3f4fcc3829-cgu.0.rcgu.o:(.text._RNvCs8p6DN5bTrrp_12rust_cortexm4main)
+ 80000c8  80000c8        0     1                 $t
+ 80000c9  80000c9       62     1                 rust_cortexm::main
+ 800012a  800012a       16     2         /Users/mike/linker-map-viewer-work/build/rust-cortexm/target/thumbv7em-none-eabihf/release/deps/rust_cortexm-624aaea38f1e54b4.rust_cortexm.61e5cf3f4fcc3829-cgu.0.rcgu.o:(.text._RNvNtCs8p6DN5bTrrp_12rust_cortexm4gpio4init)
+ 800012a  800012a        0     1                 $t
+ 800012b  800012b       16     1                 rust_cortexm::gpio::init
+ 8000140  8000140       14     2         /Users/mike/linker-map-viewer-work/build/rust-cortexm/target/thumbv7em-none-eabihf/release/deps/rust_cortexm-624aaea38f1e54b4.rust_cortexm.61e5cf3f4fcc3829-cgu.0.rcgu.o:(.text._RNvNtCs8p6DN5bTrrp_12rust_cortexm4gpio6toggle)
+ 8000140  8000140        0     1                 $t
+ 8000141  8000141       14     1                 rust_cortexm::gpio::toggle
+ 8000154  8000154       2c     2         /Users/mike/linker-map-viewer-work/build/rust-cortexm/target/thumbv7em-none-eabihf/release/deps/rust_cortexm-624aaea38f1e54b4.rust_cortexm.61e5cf3f4fcc3829-cgu.0.rcgu.o:(.text._RNvNtCs8p6DN5bTrrp_12rust_cortexm4uart9write_str)
+ 8000154  8000154        0     1                 $t
+ 8000155  8000155       2c     1                 rust_cortexm::uart::write_str
+ 8000180  8000180      118     4 .rodata
+ 8000180  8000180      100     1         /Users/mike/linker-map-viewer-work/build/rust-cortexm/target/thumbv7em-none-eabihf/release/deps/rust_cortexm-624aaea38f1e54b4.rust_cortexm.61e5cf3f4fcc3829-cgu.0.rcgu.o:(.rodata._RNvCs8p6DN5bTrrp_12rust_cortexm10CRC8_TABLE)
+ 8000180  8000180      100     1                 rust_cortexm::CRC8_TABLE
+ 8000280  8000280       16     1         /Users/mike/linker-map-viewer-work/build/rust-cortexm/target/thumbv7em-none-eabihf/release/deps/rust_cortexm-624aaea38f1e54b4.rust_cortexm.61e5cf3f4fcc3829-cgu.0.rcgu.o:(.rodata..Lanon.4e495fd1f9e22e5f4e39d2875274541b.0)
+ 8000280  8000280       16     1                 .Lanon.4e495fd1f9e22e5f4e39d2875274541b.0
+ 8000296  8000296        2     1         . = ALIGN(4)
+20000000  8000298       14     4 .data
+20000000  8000298        0     1         __sdata = .
+20000000  8000298       10     2         /Users/mike/linker-map-viewer-work/build/rust-cortexm/target/thumbv7em-none-eabihf/release/deps/rust_cortexm-624aaea38f1e54b4.rust_cortexm.61e5cf3f4fcc3829-cgu.0.rcgu.o:(.data._RNvCs8p6DN5bTrrp_12rust_cortexm11CALIBRATION)
+20000000  8000298       10     1                 rust_cortexm::CALIBRATION
+20000010  80002a8        4     4         /Users/mike/linker-map-viewer-work/build/rust-cortexm/target/thumbv7em-none-eabihf/release/deps/rust_cortexm-624aaea38f1e54b4.rust_cortexm.61e5cf3f4fcc3829-cgu.0.rcgu.o:(.data._RNvCs8p6DN5bTrrp_12rust_cortexm7COUNTER)
+20000010  80002a8        4     1                 rust_cortexm::COUNTER
+20000014  80002ac        0     1         . = ALIGN(4)
+20000014  80002ac        0     1         __edata = .
+20000014  80002ac        0     1 __sidata = LOADADDR(.data)
+20000014 20000014     1000     4 .bss
+20000014 20000014        0     1         __sbss = .
+20000014 20000014     1000     1         /Users/mike/linker-map-viewer-work/build/rust-cortexm/target/thumbv7em-none-eabihf/release/deps/rust_cortexm-624aaea38f1e54b4.rust_cortexm.61e5cf3f4fcc3829-cgu.0.rcgu.o:(.bss._RNvCs8p6DN5bTrrp_12rust_cortexm9RX_BUFFER)
+20000014 20000014     1000     1                 rust_cortexm::RX_BUFFER
+20001014 20001014        0     1         . = ALIGN(4)
+20001014 20001014        0     1         __ebss = .
+20001014 20001014       40     4 .uninit
+20001014 20001014       40     4         /Users/mike/linker-map-viewer-work/build/rust-cortexm/target/thumbv7em-none-eabihf/release/deps/rust_cortexm-624aaea38f1e54b4.rust_cortexm.61e5cf3f4fcc3829-cgu.0.rcgu.o:(.uninit.PERSIST)
+20001014 20001014       40     1                 rust_cortexm::PERSIST
+20001054 20001054        0     1         . = ALIGN(4)
+       0        0       99     1 .comment
+       0        0       99     1         <internal>:(.comment)
+       0        0       3c     1 .ARM.attributes
+       0        0       3c     1         /Users/mike/linker-map-viewer-work/build/rust-cortexm/target/thumbv7em-none-eabihf/release/deps/rust_cortexm-624aaea38f1e54b4.rust_cortexm.61e5cf3f4fcc3829-cgu.0.rcgu.o:(.ARM.attributes)
+       0        0      1e0     4 .symtab
+       0        0      1e0     4         <internal>:(.symtab)
+       0        0       63     1 .shstrtab
+       0        0       63     1         <internal>:(.shstrtab)
+       0        0      27b     1 .strtab
+       0        0      27b     1         <internal>:(.strtab)
+
+Cross Reference Table
+
+Symbol                                            File
+DefaultHandler                                    /Users/mike/linker-map-viewer-work/build/rust-cortexm/target/thumbv7em-none-eabihf/release/deps/rust_cortexm-624aaea38f1e54b4.rust_cortexm.61e5cf3f4fcc3829-cgu.0.rcgu.o
+Reset                                             /Users/mike/linker-map-viewer-work/build/rust-cortexm/target/thumbv7em-none-eabihf/release/deps/rust_cortexm-624aaea38f1e54b4.rust_cortexm.61e5cf3f4fcc3829-cgu.0.rcgu.o
+__edata                                           link.x:21
+                                                  /Users/mike/linker-map-viewer-work/build/rust-cortexm/target/thumbv7em-none-eabihf/release/deps/rust_cortexm-624aaea38f1e54b4.rust_cortexm.61e5cf3f4fcc3829-cgu.0.rcgu.o
+__sdata                                           link.x:18
+                                                  /Users/mike/linker-map-viewer-work/build/rust-cortexm/target/thumbv7em-none-eabihf/release/deps/rust_cortexm-624aaea38f1e54b4.rust_cortexm.61e5cf3f4fcc3829-cgu.0.rcgu.o
+__sidata                                          link.x:23
+                                                  /Users/mike/linker-map-viewer-work/build/rust-cortexm/target/thumbv7em-none-eabihf/release/deps/rust_cortexm-624aaea38f1e54b4.rust_cortexm.61e5cf3f4fcc3829-cgu.0.rcgu.o
+__ebss                                            link.x:29
+                                                  /Users/mike/linker-map-viewer-work/build/rust-cortexm/target/thumbv7em-none-eabihf/release/deps/rust_cortexm-624aaea38f1e54b4.rust_cortexm.61e5cf3f4fcc3829-cgu.0.rcgu.o
+__sbss                                            link.x:26
+                                                  /Users/mike/linker-map-viewer-work/build/rust-cortexm/target/thumbv7em-none-eabihf/release/deps/rust_cortexm-624aaea38f1e54b4.rust_cortexm.61e5cf3f4fcc3829-cgu.0.rcgu.o
+__RESET_VECTOR                                    /Users/mike/linker-map-viewer-work/build/rust-cortexm/target/thumbv7em-none-eabihf/release/deps/rust_cortexm-624aaea38f1e54b4.rust_cortexm.61e5cf3f4fcc3829-cgu.0.rcgu.o
+__EXCEPTIONS                                      /Users/mike/linker-map-viewer-work/build/rust-cortexm/target/thumbv7em-none-eabihf/release/deps/rust_cortexm-624aaea38f1e54b4.rust_cortexm.61e5cf3f4fcc3829-cgu.0.rcgu.o

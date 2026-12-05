@@ -1,0 +1,157 @@
+.detail {
+  display: grid;
+  gap: 26px;
+}
+
+.back {
+  margin: -6px 0 10px -10px;
+  padding-left: 6px;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 10px 14px;
+  margin: 0;
+  font-size: var(--text-subhead);
+}
+
+.facts dt {
+  color: var(--label-secondary);
+}
+
+.facts dd {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  word-break: break-all;
+}
+
+.kindSelect {
+  height: 30px;
+  padding: 0 28px 0 10px;
+  font-size: var(--text-subhead);
+  width: auto;
+}
+
+.block {
+  display: grid;
+  gap: 10px;
+}
+
+.blockTitle {
+  margin: 0;
+  font-size: var(--text-footnote);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--label-secondary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.count {
+  font-weight: 500;
+  color: var(--label-tertiary);
+}
+
+.runs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+  font-size: var(--text-subhead);
+}
+
+.runs li {
+  display: grid;
+  grid-template-columns: 10px 1fr auto auto;
+  align-items: center;
+  gap: 10px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-rows: auto auto;
+  column-gap: 14px;
+  row-gap: 5px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--separator);
+  width: 100%;
+}
+
+.rowButton {
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--separator);
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  border-radius: 0;
+}
+
+.rowButton:hover .rowName {
+  color: var(--link);
+}
+
+.rowMain {
+  min-width: 0;
+  display: grid;
+  gap: 1px;
+}
+
+.rowName {
+  font-size: var(--text-subhead);
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.rowSub {
+  font-size: var(--text-caption);
+  color: var(--label-secondary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.rowSize {
+  font-size: var(--text-subhead);
+  align-self: center;
+  text-align: right;
+}
+
+.rowBar {
+  grid-column: 1 / -1;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--fill);
+  overflow: hidden;
+}
+
+.rowBar > span {
+  display: block;
+  height: 100%;
+  border-radius: 2px;
+  opacity: 0.75;
+}

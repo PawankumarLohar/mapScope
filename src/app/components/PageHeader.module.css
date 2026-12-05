@@ -1,0 +1,34 @@
+.header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding: 56px 0 28px;
+}
+
+.text {
+  min-width: 0;
+  max-width: 760px;
+}
+
+.title {
+  margin: 6px 0 0;
+}
+
+.subtitle {
+  margin: 10px 0 0;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 734px) {
+  .header {
+    padding-top: 36px;
+  }
+}

@@ -1,0 +1,204 @@
+/*
+ * MapScope design tokens.
+ * Visual language: calm, typographic, generous whitespace; frosted navigation;
+ * pastel "textbook" memory colours. Light + dark themes via [data-theme] on <html>.
+ */
+:root {
+  color-scheme: light;
+
+  /* ── surfaces ── */
+  --bg: #ffffff;
+  --bg-page: #f5f5f7; /* tinted page band */
+  --bg-elevated: #ffffff; /* cards on tinted bands */
+  --bg-raised: #fbfbfd;
+  --bg-inset: #f5f5f7; /* wells, table headers, inputs */
+  --fill: rgba(0, 0, 0, 0.04);
+  --fill-hover: rgba(0, 0, 0, 0.06);
+  --fill-strong: rgba(118, 118, 128, 0.12); /* segmented-control track */
+  --separator: rgba(0, 0, 0, 0.08);
+  --separator-strong: #d2d2d7;
+
+  /* ── text ── */
+  --label: #1d1d1f;
+  --label-secondary: #6e6e73;
+  --label-tertiary: #86868b;
+  --label-quaternary: #aeaeb2;
+  --label-on-accent: #ffffff;
+
+  /* ── accent & system colours ── */
+  --accent: #0071e3;
+  --accent-hover: #0077ed;
+  --accent-pressed: #006edb;
+  --accent-soft: rgba(0, 113, 227, 0.1);
+  --link: #0066cc;
+  --green: #248a3d;
+  --green-soft: rgba(52, 199, 89, 0.14);
+  --orange: #c93400;
+  --orange-soft: rgba(255, 149, 0, 0.16);
+  --red: #d70015;
+  --red-soft: rgba(255, 59, 48, 0.12);
+  --yellow: #b25000;
+  --purple: #8944ab;
+
+  /* usage meter status */
+  --status-ok: #34c759;
+  --status-warn: #ff9f0a;
+  --status-critical: #ff3b30;
+
+  /* ── navigation ── */
+  --nav-height: 48px;
+  --subnav-height: 52px;
+  --nav-bg: rgba(251, 251, 253, 0.8);
+  --nav-blur: saturate(180%) blur(20px);
+
+  /* ── elevation ── */
+  --shadow-xs: 0 1px 1px rgba(0, 0, 0, 0.03), 0 1px 3px rgba(0, 0, 0, 0.04);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.03);
+  --shadow-md: 0 4px 24px rgba(0, 0, 0, 0.07);
+  --shadow-lg: 0 18px 50px rgba(0, 0, 0, 0.12), 0 4px 12px rgba(0, 0, 0, 0.05);
+  --shadow-pop: 0 10px 40px rgba(0, 0, 0, 0.16), 0 2px 8px rgba(0, 0, 0, 0.06);
+
+  /* ── shape ── */
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 28px;
+  --radius-pill: 980px;
+
+  /* ── typography ── */
+  /* one hand-lettered typeface for the whole site (code and addresses stay monospaced) */
+  --font-hand: 'Patrick Hand', 'Bradley Hand', 'Segoe Print', 'Chalkboard SE', cursive;
+  --font-text: var(--font-hand);
+  --font-display: var(--font-hand);
+  --font-mono: 'SF Mono', ui-monospace, 'JetBrains Mono', 'Cascadia Mono', Menlo, Consolas, monospace;
+
+  --text-hero: clamp(44px, 6.4vw, 80px);
+  --text-headline: clamp(34px, 4.4vw, 56px);
+  --text-title1: clamp(28px, 3.2vw, 40px);
+  --text-title2: 28px;
+  --text-title3: 21px;
+  --text-body: 17px;
+  --text-callout: 15px;
+  --text-subhead: 14px;
+  --text-footnote: 13px;
+  --text-caption: 12px;
+
+  /* ── layout ── */
+  --content-width: 1200px;
+  --gutter: clamp(16px, 4vw, 40px);
+  --section-gap: clamp(56px, 8vw, 112px);
+
+  /* ── motion ── */
+  --ease: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.34, 1.32, 0.64, 1);
+  --dur-fast: 150ms;
+  --dur: 260ms;
+  --dur-slow: 480ms;
+
+  /* ── memory kinds: pastel fills (diagram bands) + inks (text, dots, strokes) ── */
+  --kind-vectors: #f6d3ad;
+  --kind-vectors-ink: #9a4f00;
+  --kind-code: #fbe7c4;
+  --kind-code-ink: #94600a;
+  --kind-rodata: #fcdcca;
+  --kind-rodata-ink: #ad4f1d;
+  --kind-config: #f3dbe9;
+  --kind-config-ink: #973c73;
+  --kind-eeprom: #ead8f5;
+  --kind-eeprom-ink: #7739ab;
+  --kind-other: #e7e7ec;
+  --kind-other-ink: #636366;
+  --kind-data: #d3e3fb;
+  --kind-data-ink: #1b5bb8;
+  --kind-bss: #d3eedd;
+  --kind-bss-ink: #1d7442;
+  --kind-noinit: #dddaf7;
+  --kind-noinit-ink: #4a42b0;
+  --kind-heap: #f9f1c0;
+  --kind-heap-ink: #806400;
+  --kind-stack: #d4eff6;
+  --kind-stack-ink: #0c708a;
+  --kind-debug: #ececf0;
+  --kind-debug-ink: #8e8e93;
+  --kind-free: #f9f9fb;
+  --kind-free-ink: #8e8e93;
+  --kind-border: rgba(29, 29, 31, 0.14);
+  --kind-outline: #1d1d1f; /* outer stroke of the memory column, like the textbook drawing */
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg: #000000;
+  --bg-page: #000000;
+  --bg-elevated: #1c1c1e;
+  --bg-raised: #161617;
+  --bg-inset: #1c1c1e;
+  --fill: rgba(255, 255, 255, 0.06);
+  --fill-hover: rgba(255, 255, 255, 0.1);
+  --fill-strong: rgba(118, 118, 128, 0.24);
+  --separator: rgba(255, 255, 255, 0.1);
+  --separator-strong: #424245;
+
+  --label: #f5f5f7;
+  --label-secondary: #a1a1a6;
+  --label-tertiary: #86868b;
+  --label-quaternary: #636366;
+
+  --accent: #0a84ff;
+  --accent-hover: #2997ff;
+  --accent-pressed: #0071e3;
+  --accent-soft: rgba(10, 132, 255, 0.18);
+  --link: #2997ff;
+  --green: #30d158;
+  --green-soft: rgba(48, 209, 88, 0.18);
+  --orange: #ff9f0a;
+  --orange-soft: rgba(255, 159, 10, 0.18);
+  --red: #ff453a;
+  --red-soft: rgba(255, 69, 58, 0.18);
+  --yellow: #ffd60a;
+  --purple: #bf5af2;
+
+  --status-ok: #30d158;
+  --status-warn: #ff9f0a;
+  --status-critical: #ff453a;
+
+  --nav-bg: rgba(22, 22, 23, 0.8);
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.5);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.45);
+  --shadow-md: 0 4px 24px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 18px 50px rgba(0, 0, 0, 0.6);
+  --shadow-pop: 0 10px 40px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(255, 255, 255, 0.08);
+
+  --kind-vectors: #4d3216;
+  --kind-vectors-ink: #ffb86b;
+  --kind-code: #4a3b1d;
+  --kind-code-ink: #f5cf85;
+  --kind-rodata: #4d2f22;
+  --kind-rodata-ink: #ffab84;
+  --kind-config: #48283b;
+  --kind-config-ink: #f2a3d0;
+  --kind-eeprom: #3e2a4e;
+  --kind-eeprom-ink: #d6a6ff;
+  --kind-other: #2c2c2e;
+  --kind-other-ink: #aeaeb2;
+  --kind-data: #1e3556;
+  --kind-data-ink: #8cbcff;
+  --kind-bss: #1c3d2a;
+  --kind-bss-ink: #7fdca2;
+  --kind-noinit: #2c2a52;
+  --kind-noinit-ink: #aaa4ff;
+  --kind-heap: #463d14;
+  --kind-heap-ink: #f3dd72;
+  --kind-stack: #173e48;
+  --kind-stack-ink: #7fd8ee;
+  --kind-debug: #2a2a2c;
+  --kind-debug-ink: #8e8e93;
+  --kind-free: #151516;
+  --kind-free-ink: #8e8e93;
+  --kind-border: rgba(255, 255, 255, 0.16);
+  --kind-outline: #d1d1d6;
+}

@@ -1,0 +1,96 @@
+.note {
+  --ink: #232323;
+  --wash: #6fa4dc;
+  position: relative;
+  margin: 0;
+  padding: 44px 96px 40px 56px;
+  border-radius: var(--radius-xl);
+  background: #fff;
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  display: grid;
+  gap: 38px;
+  /* sizes here are tuned to the hand lettering itself */
+  font-size-adjust: none;
+}
+
+/* lettering placed directly on an existing page (e.g. next to the memory figure) */
+.bare {
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+  gap: 30px;
+}
+
+.bare .text {
+  font-size: clamp(24px, 2.35vw, 33px);
+}
+
+/* lines step inwards like hand lettering */
+.bare .line {
+  padding-left: calc(var(--indent, 0) * 0.82em);
+}
+
+/* on a dark page the bare lettering turns to chalk */
+[data-theme='dark'] .bare {
+  --ink: #f1f1f3;
+  background: transparent;
+}
+
+/* the paper card stays paper-white in the dark theme, like a printed illustration */
+[data-theme='dark'] .note:not(.bare) {
+  background: #f7f6f2;
+  box-shadow: none;
+}
+
+.paragraph {
+  position: relative;
+}
+
+.text {
+  margin: 0;
+  font-family: var(--font-hand);
+  font-size: clamp(27px, 3.1vw, 40px);
+  line-height: 1.22;
+  letter-spacing: 0.005em;
+  color: var(--ink);
+  /* a slightly heavier felt-tip stroke */
+  -webkit-text-stroke: 0.45px var(--ink);
+  paint-order: stroke fill;
+}
+
+/* each line keeps its own break and steps inwards like hand lettering */
+.line {
+  display: block;
+  padding-left: calc(var(--indent, 0) * 0.62em);
+}
+
+.flecks {
+  position: absolute;
+  top: 10px;
+  right: 0;
+  width: 80px;
+  height: calc(100% - 20px);
+  fill: var(--wash, #6fa4dc);
+  pointer-events: none;
+}
+
+@media (max-width: 734px) {
+  .note {
+    padding: 32px 52px 32px 28px;
+    gap: 28px;
+  }
+
+  /* on narrow screens let the text wrap naturally */
+  .line,
+  .bare .line {
+    display: inline;
+    padding-left: 0;
+  }
+
+  .flecks {
+    width: 44px;
+  }
+}

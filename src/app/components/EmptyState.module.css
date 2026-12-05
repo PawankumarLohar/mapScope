@@ -1,0 +1,21 @@
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 64px 24px;
+  gap: 8px;
+}
+
+.icon {
+  color: var(--label-tertiary);
+  margin-bottom: 6px;
+}
+
+.body {
+  max-width: 460px;
+}
+
+.action {
+  margin-top: 14px;
+}

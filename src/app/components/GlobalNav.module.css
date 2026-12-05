@@ -1,0 +1,141 @@
+.global {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  height: var(--nav-height);
+  background: var(--nav-bg);
+  backdrop-filter: var(--nav-blur);
+  -webkit-backdrop-filter: var(--nav-blur);
+}
+
+.globalInner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 0;
+  background: none;
+  padding: 4px 6px 4px 0;
+  color: var(--label);
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.navAction {
+  font-size: var(--text-footnote);
+  color: var(--label);
+}
+
+.local {
+  position: sticky;
+  top: var(--nav-height);
+  z-index: 49;
+  height: var(--subnav-height);
+  background: var(--nav-bg);
+  backdrop-filter: var(--nav-blur);
+  -webkit-backdrop-filter: var(--nav-blur);
+  border-bottom: 1px solid var(--separator);
+}
+.local::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: var(--separator);
+}
+
+.localInner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.docTitle {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  min-width: 0;
+  flex: 1;
+}
+
+.fileName {
+  font-family: var(--font-display);
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: 0.011em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+
+.formatName {
+  font-size: var(--text-caption);
+  color: var(--label-secondary);
+  white-space: nowrap;
+}
+
+.close {
+  align-self: center;
+  padding: 4px;
+}
+
+.tabs {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.tab,
+.tabActive {
+  border: 0;
+  background: transparent;
+  font-size: var(--text-caption);
+  padding: 6px 10px;
+  border-radius: var(--radius-pill);
+  white-space: nowrap;
+  transition:
+    color var(--dur-fast) var(--ease),
+    background-color var(--dur-fast) var(--ease);
+}
+.tab {
+  color: var(--label);
+  opacity: 0.85;
+}
+.tab:hover {
+  opacity: 1;
+  color: var(--link);
+}
+.tabActive {
+  color: var(--label-on-accent);
+  background: var(--label);
+  font-weight: 500;
+}
+[data-theme='dark'] .tabActive {
+  color: #000;
+}
+
+@media (max-width: 720px) {
+  .formatName {
+    display: none;
+  }
+  .localInner {
+    gap: 8px;
+  }
+}
