@@ -7,6 +7,10 @@ every section and symbol, and tells you which files take the most space.
 It runs in the browser. Your map file is read on your own computer and is
 never uploaded anywhere.
 
+**Try it without installing anything:** clone or download this repository and
+open [`docs/index.html`](docs/index.html) in your browser. See
+[Open it right away](#open-it-right-away).
+
 ![MapScope home page](docs/images/home.png)
 
 ## Why I built this
@@ -60,47 +64,111 @@ units (words, PC units or bytes).
 
 ## Try it
 
-The fastest way is to open the app and pick one of the example maps on the
-home page. The `samples/` folder has 39 real map files from public projects,
-one folder per toolchain.
+### Open it right away
 
-### Run it locally
+The repository includes a ready-built copy of the app,
+[`docs/index.html`](docs/index.html). It is a single file (about 1.2 MB) with
+everything inside it, so it needs no install, no build and no internet
+connection.
 
-You need [Node.js](https://nodejs.org) 22.18 or newer.
+1. Get the code: `git clone https://github.com/PawankumarLohar/mapScope.git`,
+   or on GitHub click **Code > Download ZIP** and unzip it.
+2. Open `docs/index.html` in Chrome, Edge, Firefox or Safari. Double-click it
+   in your file manager, or run:
+
+   | System | Command (from the `mapScope` folder) |
+   |---|---|
+   | macOS | `open docs/index.html` |
+   | Windows | `start docs\index.html` |
+   | Linux | `xdg-open docs/index.html` |
+
+3. Drop your `.map` file on the page, or click one of the examples.
+
+To keep the file small, it includes 8 of the example maps. The `samples/`
+folder has all 39 real map files from public projects, one folder per
+toolchain. You can drop any of them on the page, or run the development
+server below, which lists them all.
+
+Do not open the `index.html` in the project root. That is the source page for
+the development server and shows a blank page on its own.
+
+### Install and run from source
+
+You need [Git](https://git-scm.com) and [Node.js](https://nodejs.org) 22.18 or
+newer. Check what you have with `node --version`.
+
+**macOS**
+
+With [Homebrew](https://brew.sh):
 
 ```sh
-git clone <this repo>
-cd map_file_analyzer
+brew install node git
+```
+
+Or download the LTS installer from [nodejs.org](https://nodejs.org). Git
+also comes with Apple's command line tools (`xcode-select --install`).
+
+**Windows**
+
+In PowerShell or Command Prompt:
+
+```powershell
+winget install OpenJS.NodeJS.LTS
+winget install Git.Git
+```
+
+Then close the terminal and open a new one so that `node` and `git` are
+found. You can also use the installers from [nodejs.org](https://nodejs.org)
+and [git-scm.com](https://git-scm.com).
+
+**Linux**
+
+The Node.js package in many distributions is too old, so install it with
+[nvm](https://github.com/nvm-sh/nvm#installing-and-updating). Follow the
+install steps there, open a new terminal, then run:
+
+```sh
+nvm install --lts
+```
+
+Install Git with your package manager, for example
+`sudo apt install git` (Debian, Ubuntu), `sudo dnf install git` (Fedora) or
+`sudo pacman -S git` (Arch).
+
+**Then, on any system**
+
+```sh
+git clone https://github.com/PawankumarLohar/mapScope.git
+cd mapScope
 npm install
 npm run dev
 ```
 
-Then open http://localhost:5173 and drop a `.map` file on the page.
+Open http://localhost:5173 and drop a `.map` file on the page.
 
-### One HTML file, no install
+To build the app yourself:
 
 ```sh
-npm run build:single
+npm run build:docs    # rebuilds docs/index.html, the single-file app
+npm run build         # static site in dist/, to host on any web server
 ```
-
-This creates `dist-single/index.html`. It contains the whole app in one file
-(about 1.2 MB). You can copy it anywhere and open it by double-clicking. It
-works offline. Do not open the `index.html` in the project root directly; that
-one only works with `npm run dev`.
 
 ### Command line
 
-There is also a small command-line tool that uses the same parsers:
+There is also a small command-line tool that uses the same parsers. It only
+needs Node.js, so it works right after cloning, without `npm install`:
 
 ```sh
 node cli/mapscope.ts build/firmware.map
 node cli/mapscope.ts build/firmware.map --sections --symbols 20
 node cli/mapscope.ts build/firmware.map --json > memory.json
 node cli/mapscope.ts build/firmware.map --max RAM=90
+node cli/mapscope.ts build/firmware.map --detect
 ```
 
-With `--max`, the tool exits with code 2 when a region is fuller than the given
-percentage, so you can use it as a check in CI.
+`--detect` shows which format the file was recognized as, and `--format ID`
+forces a format. With `--max`, the tool exits with code 2 when a region is
+fuller than the given percentage, so you can use it as a check in CI.
 
 ## Where to find your map file
 
@@ -113,7 +181,7 @@ percentage, so you can use it as a check in CI.
 | Keil µVision | Options for Target > Listing > Linker Listing, then `Listings/<project>.map` |
 | IAR Embedded Workbench | Options > Linker > List > Generate linker map file |
 | TI Code Composer Studio | `Debug/<project>.map` |
-| MPLAB X | `dist/default/production/<project>.map` |
+| MPLAB X | `dist/default/production/<project>.X.production.map` |
 
 ## Building and testing
 
@@ -122,7 +190,12 @@ npm test              # parser and analysis tests
 npm run typecheck     # TypeScript
 npm run lint          # oxlint
 npm run build         # static site in dist/
+npm run build:docs    # single-file app in docs/index.html
 ```
+
+`docs/index.html` is generated. After changing anything in `src/`, run
+`npm run build:docs` and commit the new file, so the ready-built copy stays
+up to date.
 
 The tests parse every map in `samples/` and fail if any of them is detected as
 the wrong format or if a total printed by the linker does not match what
@@ -140,6 +213,7 @@ MapScope computes.
 - `src/worker/` parses the file in the background so the page stays responsive.
 - `cli/` is the command-line tool.
 - `docs/formats/` explains how each format is read and checked.
+- `docs/index.html` is the ready-built app (generated by `npm run build:docs`).
 
 The app uses React, TypeScript and Vite. There is no backend.
 

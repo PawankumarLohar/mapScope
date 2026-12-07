@@ -8,6 +8,7 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "build:single": "vite build --mode single",
+    "build:docs": "vite build --mode single && node -e \"require('node:fs').copyFileSync('dist-single/index.html', 'docs/index.html')\"",
     "preview": "vite preview",
     "typecheck": "tsc -b",
     "test": "vitest run",

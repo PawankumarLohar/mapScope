@@ -16,6 +16,7 @@ npm run lint          # oxlint
 npm run dev           # vite dev server (http://localhost:5173)
 npm run build         # static site → dist/
 npm run build:single  # single self-contained HTML → dist-single/
+npm run build:docs    # same, copied to docs/index.html (committed ready-built app; rerun after UI/core changes)
 node cli/mapscope.ts <file.map>   # CLI (Node runs .ts directly)
 node scripts/survey.ts [filter]   # parse every sample, print format / totals / failed cross-checks
 node scripts/shot.ts --map samples/x/y.map --view memory --out /tmp/x.png --full   # screenshot (Playwright)

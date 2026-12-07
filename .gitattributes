@@ -1,0 +1,2 @@
+# Ready-built single-file app (npm run build:docs): keep it out of language stats and diffs
+docs/index.html linguist-generated=true -diff
